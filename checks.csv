@@ -1,0 +1,30 @@
+source,check,count
+PTB-XL,CD_AFL,9
+PTB-XL,CD_V1_-1,607
+PTB-XL,CD_V1_0,16490
+PTB-XL,CD_V1_1,4702
+PTB-XL,CD_V1_neg_no_strict_proxy,11252
+PTB-XL,CD_V1_neg_not_human_validated,4187
+PTB-XL,CD_max_likelihood_10.0,1
+PTB-XL,CD_max_likelihood_100.0,4594
+PTB-XL,CD_max_likelihood_15.0,2
+PTB-XL,CD_max_likelihood_30.0,1
+PTB-XL,CD_max_likelihood_35.0,3
+PTB-XL,CD_max_likelihood_50.0,44
+PTB-XL,CD_max_likelihood_80.0,57
+PTB-XL,HYP_LVH_RVH_both,4
+PTB-XL,MI_stage1_Stadium I,145
+PTB-XL,MI_stage1_Stadium I-II,4
+PTB-XL,MI_stage1_Stadium II,84
+PTB-XL,MI_stage1_Stadium II-III,910
+PTB-XL,MI_stage1_Stadium III,948
+PTB-XL,MI_stage1_unknown,3197
+PTB-XL,NORM_plus_other_diagnostic,445
+Ningbo,CD_AFL,1302
+Ningbo,CD_V1_-1,736
+Ningbo,CD_V1_0,31039
+Ningbo,CD_V1_1,3130
+Ningbo,CD_V1_neg_no_strict_proxy,31039
+Ningbo,CD_V1_neg_sinus_only,4542
+Ningbo,HYP_LVH_RVH_both,6
+Ningbo,sinus_plus_other_code,1757

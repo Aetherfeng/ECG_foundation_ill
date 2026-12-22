@@ -1,0 +1,217 @@
+source,split,task,codes,positive
+PTB-XL,all,CD,1AVB CRBBB IRBBB CLBBB LAFB IVCD,4702
+PTB-XL,all,HYP,LVH RVH,2254
+PTB-XL,all,MI,IMI ASMI ILMI AMI ALMI LMI IPLMI IPMI PMI,5288
+PTB-XL,all,STTC,STD_ STE_ TAB_ INVT,1196
+PTB-XL,all,AF,AFIB,1514
+PTB-XL,all,NORM,NORM,9514
+PTB-XL,all,LVH,LVH,2132
+PTB-XL,all,RVH,RVH,126
+PTB-XL,all,septal,SEHYP,29
+PTB-XL,all,MI_anterior,AMI,353
+PTB-XL,all,MI_acute,,NA
+PTB-XL,all,MI_old,,NA
+PTB-XL,all,MI_unspecified,,NA
+PTB-XL,all,injury,INJAS INJAL INJIN INJLA INJIL,323
+PTB-XL,all,Q_abnormal,QWAVE,548
+PTB-XL,all,ST_depression,STD_,1009
+PTB-XL,all,ST_elevation,STE_,28
+PTB-XL,all,T_inversion,INVT,294
+PTB-XL,all,T_abnormal,TAB_,35
+PTB-XL,all,AFL,AFLT,73
+PTB-XL,all,sinus,SR,16748
+PTB-XL,all,HYP_broad,LAO/LAE LVH RAO/RAE RVH SEHYP,2649
+PTB-XL,all,MI_broad,ALMI AMI ASMI ILMI IMI INJAL INJAS INJIL INJIN INJLA IPLMI IPMI LMI PMI,5469
+PTB-XL,all,STTC_broad,ANEUR DIG EL ISCAL ISCAN ISCAS ISCIL ISCIN ISCLA ISC_ LNGQT NDT NST_,5235
+PTB-XL,train,CD,1AVB CRBBB IRBBB CLBBB LAFB IVCD,3755
+PTB-XL,train,HYP,LVH RVH,1806
+PTB-XL,train,MI,IMI ASMI ILMI AMI ALMI LMI IPLMI IPMI PMI,4235
+PTB-XL,train,STTC,STD_ STE_ TAB_ INVT,956
+PTB-XL,train,AF,AFIB,1211
+PTB-XL,train,NORM,NORM,7596
+PTB-XL,train,LVH,LVH,1708
+PTB-XL,train,RVH,RVH,102
+PTB-XL,train,septal,SEHYP,24
+PTB-XL,train,MI_anterior,AMI,282
+PTB-XL,train,MI_acute,,NA
+PTB-XL,train,MI_old,,NA
+PTB-XL,train,MI_unspecified,,NA
+PTB-XL,train,injury,INJAS INJAL INJIN INJLA INJIL,256
+PTB-XL,train,Q_abnormal,QWAVE,438
+PTB-XL,train,ST_depression,STD_,807
+PTB-XL,train,ST_elevation,STE_,22
+PTB-XL,train,T_inversion,INVT,235
+PTB-XL,train,T_abnormal,TAB_,28
+PTB-XL,train,AFL,AFLT,59
+PTB-XL,train,sinus,SR,13404
+PTB-XL,train,HYP_broad,LAO/LAE LVH RAO/RAE RVH SEHYP,2119
+PTB-XL,train,MI_broad,ALMI AMI ASMI ILMI IMI INJAL INJAS INJIL INJIN INJLA IPLMI IPMI LMI PMI,4379
+PTB-XL,train,STTC_broad,ANEUR DIG EL ISCAL ISCAN ISCAS ISCIL ISCIN ISCLA ISC_ LNGQT NDT NST_,4186
+PTB-XL,val,CD,1AVB CRBBB IRBBB CLBBB LAFB IVCD,474
+PTB-XL,val,HYP,LVH RVH,222
+PTB-XL,val,MI,IMI ASMI ILMI AMI ALMI LMI IPLMI IPMI PMI,521
+PTB-XL,val,STTC,STD_ STE_ TAB_ INVT,122
+PTB-XL,val,AF,AFIB,151
+PTB-XL,val,NORM,NORM,955
+PTB-XL,val,LVH,LVH,210
+PTB-XL,val,RVH,RVH,12
+PTB-XL,val,septal,SEHYP,3
+PTB-XL,val,MI_anterior,AMI,36
+PTB-XL,val,MI_acute,,NA
+PTB-XL,val,MI_old,,NA
+PTB-XL,val,MI_unspecified,,NA
+PTB-XL,val,injury,INJAS INJAL INJIN INJLA INJIL,36
+PTB-XL,val,Q_abnormal,QWAVE,55
+PTB-XL,val,ST_depression,STD_,101
+PTB-XL,val,ST_elevation,STE_,3
+PTB-XL,val,T_inversion,INVT,30
+PTB-XL,val,T_abnormal,TAB_,4
+PTB-XL,val,AFL,AFLT,7
+PTB-XL,val,sinus,SR,1670
+PTB-XL,val,HYP_broad,LAO/LAE LVH RAO/RAE RVH SEHYP,268
+PTB-XL,val,MI_broad,ALMI AMI ASMI ILMI IMI INJAL INJAS INJIL INJIN INJLA IPLMI IPMI LMI PMI,540
+PTB-XL,val,STTC_broad,ANEUR DIG EL ISCAL ISCAN ISCAS ISCIL ISCIN ISCLA ISC_ LNGQT NDT NST_,528
+PTB-XL,test,CD,1AVB CRBBB IRBBB CLBBB LAFB IVCD,473
+PTB-XL,test,HYP,LVH RVH,226
+PTB-XL,test,MI,IMI ASMI ILMI AMI ALMI LMI IPLMI IPMI PMI,532
+PTB-XL,test,STTC,STD_ STE_ TAB_ INVT,118
+PTB-XL,test,AF,AFIB,152
+PTB-XL,test,NORM,NORM,963
+PTB-XL,test,LVH,LVH,214
+PTB-XL,test,RVH,RVH,12
+PTB-XL,test,septal,SEHYP,2
+PTB-XL,test,MI_anterior,AMI,35
+PTB-XL,test,MI_acute,,NA
+PTB-XL,test,MI_old,,NA
+PTB-XL,test,MI_unspecified,,NA
+PTB-XL,test,injury,INJAS INJAL INJIN INJLA INJIL,31
+PTB-XL,test,Q_abnormal,QWAVE,55
+PTB-XL,test,ST_depression,STD_,101
+PTB-XL,test,ST_elevation,STE_,3
+PTB-XL,test,T_inversion,INVT,29
+PTB-XL,test,T_abnormal,TAB_,3
+PTB-XL,test,AFL,AFLT,7
+PTB-XL,test,sinus,SR,1674
+PTB-XL,test,HYP_broad,LAO/LAE LVH RAO/RAE RVH SEHYP,262
+PTB-XL,test,MI_broad,ALMI AMI ASMI ILMI IMI INJAL INJAS INJIL INJIN INJLA IPLMI IPMI LMI PMI,550
+PTB-XL,test,STTC_broad,ANEUR DIG EL ISCAL ISCAN ISCAS ISCIL ISCIN ISCLA ISC_ LNGQT NDT NST_,521
+Ningbo,all,CD,270492004 713427006 713426002 733534002 445118002 698252002,3130
+Ningbo,all,HYP,164873001 89792004,732
+Ningbo,all,MI,164865005 54329005 57054005 164867002,165
+Ningbo,all,STTC,429622005 164931005 164934002 59931005,6770
+Ningbo,all,AF,164889003,0
+Ningbo,all,NORM,,NA
+Ningbo,all,LVH,164873001,632
+Ningbo,all,RVH,89792004,106
+Ningbo,all,septal,,NA
+Ningbo,all,MI_anterior,54329005,57
+Ningbo,all,MI_acute,57054005,49
+Ningbo,all,MI_old,164867002,0
+Ningbo,all,MI_unspecified,164865005,83
+Ningbo,all,injury,,NA
+Ningbo,all,Q_abnormal,164917005,828
+Ningbo,all,ST_depression,429622005,1266
+Ningbo,all,ST_elevation,164931005,0
+Ningbo,all,T_inversion,59931005,2720
+Ningbo,all,T_abnormal,164934002,5167
+Ningbo,all,AFL,164890007,7615
+Ningbo,all,sinus,426783006,6299
+Ningbo,all,HYP_broad,,NA
+Ningbo,all,MI_broad,,NA
+Ningbo,all,STTC_broad,,NA
+Ningbo,train,CD,270492004 713427006 713426002 733534002 445118002 698252002,2462
+Ningbo,train,HYP,164873001 89792004,544
+Ningbo,train,MI,164865005 54329005 57054005 164867002,125
+Ningbo,train,STTC,429622005 164931005 164934002 59931005,5104
+Ningbo,train,AF,164889003,0
+Ningbo,train,NORM,,NA
+Ningbo,train,LVH,164873001,471
+Ningbo,train,RVH,89792004,78
+Ningbo,train,septal,,NA
+Ningbo,train,MI_anterior,54329005,40
+Ningbo,train,MI_acute,57054005,41
+Ningbo,train,MI_old,164867002,0
+Ningbo,train,MI_unspecified,164865005,63
+Ningbo,train,injury,,NA
+Ningbo,train,Q_abnormal,164917005,617
+Ningbo,train,ST_depression,429622005,953
+Ningbo,train,ST_elevation,164931005,0
+Ningbo,train,T_inversion,59931005,2049
+Ningbo,train,T_abnormal,164934002,3900
+Ningbo,train,AFL,164890007,5769
+Ningbo,train,sinus,426783006,4817
+Ningbo,train,HYP_broad,,NA
+Ningbo,train,MI_broad,,NA
+Ningbo,train,STTC_broad,,NA
+Ningbo,val,CD,270492004 713427006 713426002 733534002 445118002 698252002,308
+Ningbo,val,HYP,164873001 89792004,58
+Ningbo,val,MI,164865005 54329005 57054005 164867002,19
+Ningbo,val,STTC,429622005 164931005 164934002 59931005,678
+Ningbo,val,AF,164889003,0
+Ningbo,val,NORM,,NA
+Ningbo,val,LVH,164873001,49
+Ningbo,val,RVH,89792004,9
+Ningbo,val,septal,,NA
+Ningbo,val,MI_anterior,54329005,10
+Ningbo,val,MI_acute,57054005,3
+Ningbo,val,MI_old,164867002,0
+Ningbo,val,MI_unspecified,164865005,8
+Ningbo,val,injury,,NA
+Ningbo,val,Q_abnormal,164917005,83
+Ningbo,val,ST_depression,429622005,118
+Ningbo,val,ST_elevation,164931005,0
+Ningbo,val,T_inversion,59931005,274
+Ningbo,val,T_abnormal,164934002,523
+Ningbo,val,AFL,164890007,697
+Ningbo,val,sinus,426783006,568
+Ningbo,val,HYP_broad,,NA
+Ningbo,val,MI_broad,,NA
+Ningbo,val,STTC_broad,,NA
+Ningbo,test,CD,270492004 713427006 713426002 733534002 445118002 698252002,308
+Ningbo,test,HYP,164873001 89792004,69
+Ningbo,test,MI,164865005 54329005 57054005 164867002,14
+Ningbo,test,STTC,429622005 164931005 164934002 59931005,648
+Ningbo,test,AF,164889003,0
+Ningbo,test,NORM,,NA
+Ningbo,test,LVH,164873001,59
+Ningbo,test,RVH,89792004,10
+Ningbo,test,septal,,NA
+Ningbo,test,MI_anterior,54329005,7
+Ningbo,test,MI_acute,57054005,3
+Ningbo,test,MI_old,164867002,0
+Ningbo,test,MI_unspecified,164865005,6
+Ningbo,test,injury,,NA
+Ningbo,test,Q_abnormal,164917005,66
+Ningbo,test,ST_depression,429622005,107
+Ningbo,test,ST_elevation,164931005,0
+Ningbo,test,T_inversion,59931005,238
+Ningbo,test,T_abnormal,164934002,509
+Ningbo,test,AFL,164890007,698
+Ningbo,test,sinus,426783006,651
+Ningbo,test,HYP_broad,,NA
+Ningbo,test,MI_broad,,NA
+Ningbo,test,STTC_broad,,NA
+Ningbo,excluded,CD,270492004 713427006 713426002 733534002 445118002 698252002,52
+Ningbo,excluded,HYP,164873001 89792004,61
+Ningbo,excluded,MI,164865005 54329005 57054005 164867002,7
+Ningbo,excluded,STTC,429622005 164931005 164934002 59931005,340
+Ningbo,excluded,AF,164889003,0
+Ningbo,excluded,NORM,,NA
+Ningbo,excluded,LVH,164873001,53
+Ningbo,excluded,RVH,89792004,9
+Ningbo,excluded,septal,,NA
+Ningbo,excluded,MI_anterior,54329005,0
+Ningbo,excluded,MI_acute,57054005,2
+Ningbo,excluded,MI_old,164867002,0
+Ningbo,excluded,MI_unspecified,164865005,6
+Ningbo,excluded,injury,,NA
+Ningbo,excluded,Q_abnormal,164917005,62
+Ningbo,excluded,ST_depression,429622005,88
+Ningbo,excluded,ST_elevation,164931005,0
+Ningbo,excluded,T_inversion,59931005,159
+Ningbo,excluded,T_abnormal,164934002,235
+Ningbo,excluded,AFL,164890007,451
+Ningbo,excluded,sinus,426783006,263
+Ningbo,excluded,HYP_broad,,NA
+Ningbo,excluded,MI_broad,,NA
+Ningbo,excluded,STTC_broad,,NA

@@ -1,0 +1,12 @@
+work/
+model/
+__pycache__/
+*.npz
+*.pt
+*.pth
+*.zip
+*.log
+*.mat
+*.hea
+*.dat
+.env

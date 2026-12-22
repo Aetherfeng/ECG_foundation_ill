@@ -1,0 +1,17 @@
+{
+  "included": 32610,
+  "raw_repeated": 3,
+  "cross_db": 0,
+  "1_repeated": 0,
+  "1_cross_split": 0,
+  "2_repeated": 0,
+  "2_cross_split": 0,
+  "fields": [
+    "#Age",
+    "#Dx",
+    "#Hx",
+    "#Rx",
+    "#Sex",
+    "#Sx"
+  ]
+}

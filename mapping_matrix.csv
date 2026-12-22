@@ -1,0 +1,7 @@
+task,PTB_XL,Ningbo,Georgia,decision
+CD,4702,3130,pending,retain_frozen_baseline
+HYP,2254,732,pending,audit_LVH_separately
+MI,5288,165,pending,defer
+STTC,1196,6770,pending,audit_ST_depression_separately
+AF,1514,0,pending,exclude_from_joint_analysis
+NORM,9514,NA,pending,PTB_only

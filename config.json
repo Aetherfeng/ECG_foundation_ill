@@ -1,0 +1,26 @@
+{
+  "seed": 42,
+  "torch": "2.7.1",
+  "python": "3.11.18",
+  "numpy": "2.3.5",
+  "scipy": "1.17.1",
+  "cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "architecture": "frozen Net1D 12x5000 -> 1024 -> Linear(1)",
+  "preprocessing": "util.filter_bandpass 500 Hz; per-record global z; train-only feature z",
+  "loss": "weighted BCEWithLogitsLoss",
+  "optimizer": "AdamW",
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "batch": 256,
+  "epochs": 50,
+  "patience": 8,
+  "selection": "max val AUROC",
+  "threshold": "source val Youden",
+  "bootstrap": 1000,
+  "split": "PTB 1-8/9/10; Ningbo stratified 80/10/10",
+  "best_epoch": {
+    "full": 7,
+    "ningbo": 5
+  }
+}
