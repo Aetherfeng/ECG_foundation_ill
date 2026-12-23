@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "config_hash": "05c4b0fbe034ba5b36d83fe6c1c09a683e10e923434032244a95c3ef0dada0d8",
+  "records": 30,
+  "valid": 120,
+  "distinct": {
+    "R2": [
+      6,
+      12,
+      13
+    ],
+    "R3": [
+      6,
+      11,
+      12
+    ],
+    "R4": [
+      6,
+      10,
+      9
+    ],
+    "R6": [
+      15,
+      20,
+      20
+    ]
+  },
+  "tokens": 176708,
+  "estimated_USD": 0.026163858
+}
