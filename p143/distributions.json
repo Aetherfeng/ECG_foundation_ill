@@ -1,0 +1,90 @@
+{
+  "PTB": {
+    "Founder": {
+      "CD": {
+        "negative_median": 0.0617,
+        "positive_median": 0.96475
+      },
+      "LVH": {
+        "negative_median": 0.0475,
+        "positive_median": 0.87855
+      },
+      "STD": {
+        "negative_median": 0.0373,
+        "positive_median": 0.71405
+      }
+    },
+    "TDA": {
+      "CD": {
+        "negative_median": 0.3877,
+        "positive_median": 0.4886
+      },
+      "LVH": {
+        "negative_median": 0.3987,
+        "positive_median": 0.55835
+      },
+      "STD": {
+        "negative_median": 0.4124,
+        "positive_median": 0.49575
+      }
+    },
+    "Measurement": {
+      "CD": {
+        "negative_median": 0.2172,
+        "positive_median": 0.85825
+      },
+      "LVH": {
+        "negative_median": 0.062,
+        "positive_median": 0.91235
+      },
+      "STD": {
+        "negative_median": 0.2309,
+        "positive_median": 0.71435
+      }
+    }
+  },
+  "NB": {
+    "Founder": {
+      "CD": {
+        "negative_median": 0.009,
+        "positive_median": 0.9793
+      },
+      "LVH": {
+        "negative_median": 0.0052,
+        "positive_median": 0.9862
+      },
+      "STD": {
+        "negative_median": 0.00855,
+        "positive_median": 0.88445
+      }
+    },
+    "TDA": {
+      "CD": {
+        "negative_median": 0.3788,
+        "positive_median": 0.5629
+      },
+      "LVH": {
+        "negative_median": 0.2904,
+        "positive_median": 0.6171
+      },
+      "STD": {
+        "negative_median": 0.3825,
+        "positive_median": 0.54515
+      }
+    },
+    "Measurement": {
+      "CD": {
+        "negative_median": 0.2241,
+        "positive_median": 0.8027
+      },
+      "LVH": {
+        "negative_median": 0.0168,
+        "positive_median": 0.9833
+      },
+      "STD": {
+        "negative_median": 0.1461,
+        "positive_median": 0.78185
+      }
+    }
+  }
+}
