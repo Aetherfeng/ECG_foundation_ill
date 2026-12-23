@@ -1,0 +1,234 @@
+{
+  "PTB": {
+    "Founder": {
+      "CD": {
+        "slope": 0.8224350724054431,
+        "intercept": -1.204605217844569,
+        "n": 2125,
+        "positive": 474,
+        "negative": 1651,
+        "prevalence": 0.22305882352941175,
+        "logit_mean": -1.040974296024617,
+        "logit_std": 3.445776909289926,
+        "input": "raw_logit",
+        "pool": null
+      },
+      "LVH": {
+        "slope": 0.8238597959937466,
+        "intercept": -1.870364911126333,
+        "n": 2125,
+        "positive": 208,
+        "negative": 1917,
+        "prevalence": 0.09788235294117648,
+        "logit_mean": -2.4257710851842864,
+        "logit_std": 2.7986405122458318,
+        "input": "raw_logit",
+        "pool": null
+      },
+      "STD": {
+        "slope": 0.6211441194955395,
+        "intercept": -2.445276058426588,
+        "n": 2125,
+        "positive": 98,
+        "negative": 2027,
+        "prevalence": 0.04611764705882353,
+        "logit_mean": -3.0378891944867723,
+        "logit_std": 3.0428810395169044,
+        "input": "raw_logit",
+        "pool": null
+      }
+    },
+    "TDA": {
+      "CD": {
+        "slope": 1.1032436262612315,
+        "intercept": -1.1286569645748077,
+        "n": 2125,
+        "positive": 474,
+        "negative": 1651,
+        "prevalence": 0.22305882352941175,
+        "logit_mean": -0.22975792385988375,
+        "logit_std": 0.7632036611802515,
+        "input": "raw_logit",
+        "pool": "T2"
+      },
+      "LVH": {
+        "slope": 0.9501385520072189,
+        "intercept": -2.1316558133736043,
+        "n": 2125,
+        "positive": 208,
+        "negative": 1917,
+        "prevalence": 0.09788235294117648,
+        "logit_mean": -0.35615917421702076,
+        "logit_std": 0.8669049661880882,
+        "input": "raw_logit",
+        "pool": "T3"
+      },
+      "STD": {
+        "slope": 0.7265257971382324,
+        "intercept": -2.9020982699521873,
+        "n": 2125,
+        "positive": 98,
+        "negative": 2027,
+        "prevalence": 0.04611764705882353,
+        "logit_mean": -0.4326256763531881,
+        "logit_std": 0.9366094263993674,
+        "input": "raw_logit",
+        "pool": "T2"
+      }
+    },
+    "Measurement": {
+      "CD": {
+        "slope": 0.9985032105651295,
+        "intercept": -1.2618213127700884,
+        "n": 2125,
+        "positive": 474,
+        "negative": 1651,
+        "prevalence": 0.22305882352941175,
+        "logit_mean": -0.3803349254587117,
+        "logit_std": 2.2342117854881876,
+        "input": "raw_logit",
+        "pool": null
+      },
+      "LVH": {
+        "slope": 0.8667765318311071,
+        "intercept": -2.0232524961184963,
+        "n": 2125,
+        "positive": 208,
+        "negative": 1917,
+        "prevalence": 0.09788235294117648,
+        "logit_mean": -2.1564882352106713,
+        "logit_std": 2.7301426726218687,
+        "input": "raw_logit",
+        "pool": null
+      },
+      "STD": {
+        "slope": 0.7536622992306956,
+        "intercept": -2.8338464108093055,
+        "n": 2125,
+        "positive": 98,
+        "negative": 2027,
+        "prevalence": 0.04611764705882353,
+        "logit_mean": -1.2865896543422166,
+        "logit_std": 1.9305847919289711,
+        "input": "raw_logit",
+        "pool": null
+      }
+    }
+  },
+  "NB": {
+    "Founder": {
+      "CD": {
+        "slope": 0.8355915218836011,
+        "intercept": -1.9551734491049098,
+        "n": 3260,
+        "positive": 307,
+        "negative": 2953,
+        "prevalence": 0.09417177914110429,
+        "logit_mean": -3.516452511614817,
+        "logit_std": 3.6712674145403503,
+        "input": "raw_logit",
+        "pool": null
+      },
+      "LVH": {
+        "slope": 0.7915655255324481,
+        "intercept": -3.760208965781588,
+        "n": 3260,
+        "positive": 49,
+        "negative": 3211,
+        "prevalence": 0.015030674846625767,
+        "logit_mean": -4.645482769100984,
+        "logit_std": 2.9168368131166993,
+        "input": "raw_logit",
+        "pool": null
+      },
+      "STD": {
+        "slope": 0.6327797243564054,
+        "intercept": -2.700101699518595,
+        "n": 3260,
+        "positive": 118,
+        "negative": 3142,
+        "prevalence": 0.03619631901840491,
+        "logit_mean": -4.144060054724248,
+        "logit_std": 3.4693917924786293,
+        "input": "raw_logit",
+        "pool": null
+      }
+    },
+    "TDA": {
+      "CD": {
+        "slope": 0.896708194009749,
+        "intercept": -2.2070190461803567,
+        "n": 3260,
+        "positive": 307,
+        "negative": 2953,
+        "prevalence": 0.09417177914110429,
+        "logit_mean": -0.35706456655327895,
+        "logit_std": 1.1230994239635745,
+        "input": "raw_logit",
+        "pool": "T2"
+      },
+      "LVH": {
+        "slope": 0.4993435639103677,
+        "intercept": -3.938449378729959,
+        "n": 3260,
+        "positive": 49,
+        "negative": 3211,
+        "prevalence": 0.015030674846625767,
+        "logit_mean": -0.952039285389238,
+        "logit_std": 1.5831175766734613,
+        "input": "raw_logit",
+        "pool": "T2"
+      },
+      "STD": {
+        "slope": 0.7966794185452788,
+        "intercept": -3.163715953736174,
+        "n": 3260,
+        "positive": 118,
+        "negative": 3142,
+        "prevalence": 0.03619631901840491,
+        "logit_mean": -0.4561459014420769,
+        "logit_std": 1.0000621059884884,
+        "input": "raw_logit",
+        "pool": "T2"
+      }
+    },
+    "Measurement": {
+      "CD": {
+        "slope": 0.9841668836676497,
+        "intercept": -2.2017592850179857,
+        "n": 3260,
+        "positive": 307,
+        "negative": 2953,
+        "prevalence": 0.09417177914110429,
+        "logit_mean": -0.9658675202837019,
+        "logit_std": 1.770806265086429,
+        "input": "raw_logit",
+        "pool": null
+      },
+      "LVH": {
+        "slope": 0.8133986541189984,
+        "intercept": -4.040126934947802,
+        "n": 3260,
+        "positive": 49,
+        "negative": 3211,
+        "prevalence": 0.015030674846625767,
+        "logit_mean": -3.7007114793853892,
+        "logit_std": 2.6681604333757964,
+        "input": "raw_logit",
+        "pool": null
+      },
+      "STD": {
+        "slope": 0.4646796433400583,
+        "intercept": -3.048877228056465,
+        "n": 3260,
+        "positive": 118,
+        "negative": 3142,
+        "prevalence": 0.03619631901840491,
+        "logit_mean": -1.4887056834630075,
+        "logit_std": 2.124285949544824,
+        "input": "raw_logit",
+        "pool": null
+      }
+    }
+  }
+}
