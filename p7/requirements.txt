@@ -1,0 +1,6 @@
+numpy==1.26.4
+scipy==1.13.1
+pandas==2.2.3
+giotto-tda==0.6.2
+wfdb==4.2.0
+pyarrow==18.1.0

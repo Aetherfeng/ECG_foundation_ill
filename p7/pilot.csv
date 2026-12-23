@@ -1,0 +1,3 @@
+db,n,workers,wall_seconds,mean_worker_seconds,failed,fallback,max_betti,detector_exceptions
+PTB,100,6,31.11106,1.42099966,0,7,21,0
+NB,100,6,27.57304,1.24055652,0,3,32,0
