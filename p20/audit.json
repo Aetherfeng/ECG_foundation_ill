@@ -1,0 +1,28 @@
+{
+  "PTB": {
+    "unit": "patient",
+    "n": 20805,
+    "groups": 18188,
+    "multi": 1937,
+    "max_records": 10,
+    "split_overlap": [
+      0,
+      0,
+      0
+    ],
+    "identical_preprocessed_all_splits": 0
+  },
+  "NB": {
+    "unit": "record",
+    "n": 32281,
+    "groups": 32281,
+    "multi": 0,
+    "max_records": 1,
+    "split_overlap": [
+      0,
+      0,
+      0
+    ],
+    "identical_preprocessed_all_splits": 0
+  }
+}
