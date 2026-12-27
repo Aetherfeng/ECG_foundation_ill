@@ -1,0 +1,704 @@
+{
+  "PTB_M": {
+    "configs": {
+      "base": {
+        "width": 64,
+        "depth": 1,
+        "res": false,
+        "norm": "none",
+        "drop": 0.0,
+        "act": "GELU",
+        "opt": "AdamW",
+        "schedule": "fixed",
+        "epochs": 50
+      },
+      "extended": {
+        "width": 64,
+        "depth": 1,
+        "res": false,
+        "norm": "none",
+        "drop": 0.0,
+        "act": "GELU",
+        "opt": "AdamW",
+        "schedule": "fixed",
+        "epochs": 200
+      },
+      "cos": {
+        "width": 64,
+        "depth": 1,
+        "res": false,
+        "norm": "none",
+        "drop": 0.0,
+        "act": "GELU",
+        "opt": "AdamW",
+        "schedule": "cos",
+        "epochs": 200
+      },
+      "plateau": {
+        "width": 64,
+        "depth": 1,
+        "res": false,
+        "norm": "none",
+        "drop": 0.0,
+        "act": "GELU",
+        "opt": "AdamW",
+        "schedule": "plateau",
+        "epochs": 200
+      },
+      "wide": {
+        "width": 128,
+        "depth": 1,
+        "res": false,
+        "norm": "none",
+        "drop": 0.0,
+        "act": "GELU",
+        "opt": "AdamW",
+        "schedule": "fixed",
+        "epochs": 200
+      },
+      "deep": {
+        "width": 64,
+        "depth": 2,
+        "res": false,
+        "norm": "none",
+        "drop": 0.0,
+        "act": "GELU",
+        "opt": "AdamW",
+        "schedule": "fixed",
+        "epochs": 200
+      },
+      "residual": {
+        "width": 64,
+        "depth": 2,
+        "res": true,
+        "norm": "none",
+        "drop": 0.0,
+        "act": "GELU",
+        "opt": "AdamW",
+        "schedule": "fixed",
+        "epochs": 200
+      },
+      "BN": {
+        "width": 64,
+        "depth": 1,
+        "res": false,
+        "norm": "BN",
+        "drop": 0.0,
+        "act": "GELU",
+        "opt": "AdamW",
+        "schedule": "fixed",
+        "epochs": 200
+      },
+      "LN": {
+        "width": 64,
+        "depth": 1,
+        "res": false,
+        "norm": "LN",
+        "drop": 0.0,
+        "act": "GELU",
+        "opt": "AdamW",
+        "schedule": "fixed",
+        "epochs": 200
+      },
+      "drop0.1": {
+        "width": 64,
+        "depth": 1,
+        "res": false,
+        "norm": "none",
+        "drop": 0.1,
+        "act": "GELU",
+        "opt": "AdamW",
+        "schedule": "fixed",
+        "epochs": 200
+      },
+      "drop0.2": {
+        "width": 64,
+        "depth": 1,
+        "res": false,
+        "norm": "none",
+        "drop": 0.2,
+        "act": "GELU",
+        "opt": "AdamW",
+        "schedule": "fixed",
+        "epochs": 200
+      },
+      "drop0.4": {
+        "width": 64,
+        "depth": 1,
+        "res": false,
+        "norm": "none",
+        "drop": 0.4,
+        "act": "GELU",
+        "opt": "AdamW",
+        "schedule": "fixed",
+        "epochs": 200
+      },
+      "ReLU": {
+        "width": 64,
+        "depth": 1,
+        "res": false,
+        "norm": "none",
+        "drop": 0.0,
+        "act": "ReLU",
+        "opt": "AdamW",
+        "schedule": "fixed",
+        "epochs": 200
+      },
+      "PReLU": {
+        "width": 64,
+        "depth": 1,
+        "res": false,
+        "norm": "none",
+        "drop": 0.0,
+        "act": "PReLU",
+        "opt": "AdamW",
+        "schedule": "fixed",
+        "epochs": 200
+      },
+      "NAdam": {
+        "width": 64,
+        "depth": 1,
+        "res": false,
+        "norm": "none",
+        "drop": 0.0,
+        "act": "GELU",
+        "opt": "NAdam",
+        "schedule": "fixed",
+        "epochs": 200
+      },
+      "combo": {
+        "width": 64,
+        "depth": 2,
+        "res": true,
+        "norm": "LN",
+        "drop": 0.4,
+        "act": "GELU",
+        "opt": "AdamW",
+        "schedule": "fixed",
+        "epochs": 200
+      }
+    },
+    "winner": "combo"
+  },
+  "NB_M": {
+    "configs": {
+      "base": {
+        "width": 64,
+        "depth": 1,
+        "res": false,
+        "norm": "none",
+        "drop": 0.0,
+        "act": "GELU",
+        "opt": "AdamW",
+        "schedule": "fixed",
+        "epochs": 50
+      },
+      "extended": {
+        "width": 64,
+        "depth": 1,
+        "res": false,
+        "norm": "none",
+        "drop": 0.0,
+        "act": "GELU",
+        "opt": "AdamW",
+        "schedule": "fixed",
+        "epochs": 200
+      },
+      "cos": {
+        "width": 64,
+        "depth": 1,
+        "res": false,
+        "norm": "none",
+        "drop": 0.0,
+        "act": "GELU",
+        "opt": "AdamW",
+        "schedule": "cos",
+        "epochs": 200
+      },
+      "plateau": {
+        "width": 64,
+        "depth": 1,
+        "res": false,
+        "norm": "none",
+        "drop": 0.0,
+        "act": "GELU",
+        "opt": "AdamW",
+        "schedule": "plateau",
+        "epochs": 200
+      },
+      "wide": {
+        "width": 128,
+        "depth": 1,
+        "res": false,
+        "norm": "none",
+        "drop": 0.0,
+        "act": "GELU",
+        "opt": "AdamW",
+        "schedule": "fixed",
+        "epochs": 200
+      },
+      "deep": {
+        "width": 64,
+        "depth": 2,
+        "res": false,
+        "norm": "none",
+        "drop": 0.0,
+        "act": "GELU",
+        "opt": "AdamW",
+        "schedule": "fixed",
+        "epochs": 200
+      },
+      "residual": {
+        "width": 64,
+        "depth": 2,
+        "res": true,
+        "norm": "none",
+        "drop": 0.0,
+        "act": "GELU",
+        "opt": "AdamW",
+        "schedule": "fixed",
+        "epochs": 200
+      },
+      "BN": {
+        "width": 64,
+        "depth": 1,
+        "res": false,
+        "norm": "BN",
+        "drop": 0.0,
+        "act": "GELU",
+        "opt": "AdamW",
+        "schedule": "fixed",
+        "epochs": 200
+      },
+      "LN": {
+        "width": 64,
+        "depth": 1,
+        "res": false,
+        "norm": "LN",
+        "drop": 0.0,
+        "act": "GELU",
+        "opt": "AdamW",
+        "schedule": "fixed",
+        "epochs": 200
+      },
+      "drop0.1": {
+        "width": 64,
+        "depth": 1,
+        "res": false,
+        "norm": "none",
+        "drop": 0.1,
+        "act": "GELU",
+        "opt": "AdamW",
+        "schedule": "fixed",
+        "epochs": 200
+      },
+      "drop0.2": {
+        "width": 64,
+        "depth": 1,
+        "res": false,
+        "norm": "none",
+        "drop": 0.2,
+        "act": "GELU",
+        "opt": "AdamW",
+        "schedule": "fixed",
+        "epochs": 200
+      },
+      "drop0.4": {
+        "width": 64,
+        "depth": 1,
+        "res": false,
+        "norm": "none",
+        "drop": 0.4,
+        "act": "GELU",
+        "opt": "AdamW",
+        "schedule": "fixed",
+        "epochs": 200
+      },
+      "ReLU": {
+        "width": 64,
+        "depth": 1,
+        "res": false,
+        "norm": "none",
+        "drop": 0.0,
+        "act": "ReLU",
+        "opt": "AdamW",
+        "schedule": "fixed",
+        "epochs": 200
+      },
+      "PReLU": {
+        "width": 64,
+        "depth": 1,
+        "res": false,
+        "norm": "none",
+        "drop": 0.0,
+        "act": "PReLU",
+        "opt": "AdamW",
+        "schedule": "fixed",
+        "epochs": 200
+      },
+      "NAdam": {
+        "width": 64,
+        "depth": 1,
+        "res": false,
+        "norm": "none",
+        "drop": 0.0,
+        "act": "GELU",
+        "opt": "NAdam",
+        "schedule": "fixed",
+        "epochs": 200
+      },
+      "combo": {
+        "width": 64,
+        "depth": 2,
+        "res": true,
+        "norm": "LN",
+        "drop": 0.0,
+        "act": "GELU",
+        "opt": "AdamW",
+        "schedule": "fixed",
+        "epochs": 200
+      }
+    },
+    "winner": "residual"
+  },
+  "PTB_N0": {
+    "configs": {
+      "base": {
+        "width": 128,
+        "depth": 1,
+        "res": false,
+        "norm": "none",
+        "drop": 0.2,
+        "act": "GELU",
+        "opt": "AdamW",
+        "schedule": "fixed",
+        "epochs": 50
+      },
+      "cos": {
+        "width": 128,
+        "depth": 1,
+        "res": false,
+        "norm": "none",
+        "drop": 0.2,
+        "act": "GELU",
+        "opt": "AdamW",
+        "schedule": "cos",
+        "epochs": 50
+      },
+      "plateau": {
+        "width": 128,
+        "depth": 1,
+        "res": false,
+        "norm": "none",
+        "drop": 0.2,
+        "act": "GELU",
+        "opt": "AdamW",
+        "schedule": "plateau",
+        "epochs": 50
+      },
+      "wide": {
+        "width": 256,
+        "depth": 1,
+        "res": false,
+        "norm": "none",
+        "drop": 0.2,
+        "act": "GELU",
+        "opt": "AdamW",
+        "schedule": "fixed",
+        "epochs": 50
+      },
+      "deep": {
+        "width": 128,
+        "depth": 2,
+        "res": false,
+        "norm": "none",
+        "drop": 0.2,
+        "act": "GELU",
+        "opt": "AdamW",
+        "schedule": "fixed",
+        "epochs": 50
+      },
+      "residual": {
+        "width": 128,
+        "depth": 2,
+        "res": true,
+        "norm": "none",
+        "drop": 0.2,
+        "act": "GELU",
+        "opt": "AdamW",
+        "schedule": "fixed",
+        "epochs": 50
+      },
+      "BN": {
+        "width": 128,
+        "depth": 1,
+        "res": false,
+        "norm": "BN",
+        "drop": 0.2,
+        "act": "GELU",
+        "opt": "AdamW",
+        "schedule": "fixed",
+        "epochs": 50
+      },
+      "LN": {
+        "width": 128,
+        "depth": 1,
+        "res": false,
+        "norm": "LN",
+        "drop": 0.2,
+        "act": "GELU",
+        "opt": "AdamW",
+        "schedule": "fixed",
+        "epochs": 50
+      },
+      "drop0.0": {
+        "width": 128,
+        "depth": 1,
+        "res": false,
+        "norm": "none",
+        "drop": 0.0,
+        "act": "GELU",
+        "opt": "AdamW",
+        "schedule": "fixed",
+        "epochs": 50
+      },
+      "drop0.1": {
+        "width": 128,
+        "depth": 1,
+        "res": false,
+        "norm": "none",
+        "drop": 0.1,
+        "act": "GELU",
+        "opt": "AdamW",
+        "schedule": "fixed",
+        "epochs": 50
+      },
+      "drop0.4": {
+        "width": 128,
+        "depth": 1,
+        "res": false,
+        "norm": "none",
+        "drop": 0.4,
+        "act": "GELU",
+        "opt": "AdamW",
+        "schedule": "fixed",
+        "epochs": 50
+      },
+      "ReLU": {
+        "width": 128,
+        "depth": 1,
+        "res": false,
+        "norm": "none",
+        "drop": 0.2,
+        "act": "ReLU",
+        "opt": "AdamW",
+        "schedule": "fixed",
+        "epochs": 50
+      },
+      "PReLU": {
+        "width": 128,
+        "depth": 1,
+        "res": false,
+        "norm": "none",
+        "drop": 0.2,
+        "act": "PReLU",
+        "opt": "AdamW",
+        "schedule": "fixed",
+        "epochs": 50
+      },
+      "NAdam": {
+        "width": 128,
+        "depth": 1,
+        "res": false,
+        "norm": "none",
+        "drop": 0.2,
+        "act": "GELU",
+        "opt": "NAdam",
+        "schedule": "fixed",
+        "epochs": 50
+      },
+      "combo": {
+        "width": 128,
+        "depth": 1,
+        "res": false,
+        "norm": "none",
+        "drop": 0.4,
+        "act": "ReLU",
+        "opt": "AdamW",
+        "schedule": "cos",
+        "epochs": 50
+      }
+    },
+    "winner": "combo"
+  },
+  "NB_N0": {
+    "configs": {
+      "base": {
+        "width": 128,
+        "depth": 1,
+        "res": false,
+        "norm": "none",
+        "drop": 0.2,
+        "act": "GELU",
+        "opt": "AdamW",
+        "schedule": "fixed",
+        "epochs": 50
+      },
+      "cos": {
+        "width": 128,
+        "depth": 1,
+        "res": false,
+        "norm": "none",
+        "drop": 0.2,
+        "act": "GELU",
+        "opt": "AdamW",
+        "schedule": "cos",
+        "epochs": 50
+      },
+      "plateau": {
+        "width": 128,
+        "depth": 1,
+        "res": false,
+        "norm": "none",
+        "drop": 0.2,
+        "act": "GELU",
+        "opt": "AdamW",
+        "schedule": "plateau",
+        "epochs": 50
+      },
+      "wide": {
+        "width": 256,
+        "depth": 1,
+        "res": false,
+        "norm": "none",
+        "drop": 0.2,
+        "act": "GELU",
+        "opt": "AdamW",
+        "schedule": "fixed",
+        "epochs": 50
+      },
+      "deep": {
+        "width": 128,
+        "depth": 2,
+        "res": false,
+        "norm": "none",
+        "drop": 0.2,
+        "act": "GELU",
+        "opt": "AdamW",
+        "schedule": "fixed",
+        "epochs": 50
+      },
+      "residual": {
+        "width": 128,
+        "depth": 2,
+        "res": true,
+        "norm": "none",
+        "drop": 0.2,
+        "act": "GELU",
+        "opt": "AdamW",
+        "schedule": "fixed",
+        "epochs": 50
+      },
+      "BN": {
+        "width": 128,
+        "depth": 1,
+        "res": false,
+        "norm": "BN",
+        "drop": 0.2,
+        "act": "GELU",
+        "opt": "AdamW",
+        "schedule": "fixed",
+        "epochs": 50
+      },
+      "LN": {
+        "width": 128,
+        "depth": 1,
+        "res": false,
+        "norm": "LN",
+        "drop": 0.2,
+        "act": "GELU",
+        "opt": "AdamW",
+        "schedule": "fixed",
+        "epochs": 50
+      },
+      "drop0.0": {
+        "width": 128,
+        "depth": 1,
+        "res": false,
+        "norm": "none",
+        "drop": 0.0,
+        "act": "GELU",
+        "opt": "AdamW",
+        "schedule": "fixed",
+        "epochs": 50
+      },
+      "drop0.1": {
+        "width": 128,
+        "depth": 1,
+        "res": false,
+        "norm": "none",
+        "drop": 0.1,
+        "act": "GELU",
+        "opt": "AdamW",
+        "schedule": "fixed",
+        "epochs": 50
+      },
+      "drop0.4": {
+        "width": 128,
+        "depth": 1,
+        "res": false,
+        "norm": "none",
+        "drop": 0.4,
+        "act": "GELU",
+        "opt": "AdamW",
+        "schedule": "fixed",
+        "epochs": 50
+      },
+      "ReLU": {
+        "width": 128,
+        "depth": 1,
+        "res": false,
+        "norm": "none",
+        "drop": 0.2,
+        "act": "ReLU",
+        "opt": "AdamW",
+        "schedule": "fixed",
+        "epochs": 50
+      },
+      "PReLU": {
+        "width": 128,
+        "depth": 1,
+        "res": false,
+        "norm": "none",
+        "drop": 0.2,
+        "act": "PReLU",
+        "opt": "AdamW",
+        "schedule": "fixed",
+        "epochs": 50
+      },
+      "NAdam": {
+        "width": 128,
+        "depth": 1,
+        "res": false,
+        "norm": "none",
+        "drop": 0.2,
+        "act": "GELU",
+        "opt": "NAdam",
+        "schedule": "fixed",
+        "epochs": 50
+      },
+      "combo": {
+        "width": 128,
+        "depth": 1,
+        "res": false,
+        "norm": "LN",
+        "drop": 0.2,
+        "act": "ReLU",
+        "opt": "AdamW",
+        "schedule": "cos",
+        "epochs": 50
+      }
+    },
+    "winner": "combo"
+  }
+}
